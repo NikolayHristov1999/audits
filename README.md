@@ -16,7 +16,7 @@ Cross-chain, omnichain and DeFi security — from LayerZero OFTs to AMMs, vaults
 
 <br/>
 
-![Private Reviews](https://img.shields.io/badge/Private_Reviews-28-5924e1?style=flat-square)
+![Private Reviews](https://img.shields.io/badge/Private_Reviews-30-5924e1?style=flat-square)
 ![1st Places](https://img.shields.io/badge/🥇_1st_Places-2-f5b301?style=flat-square)
 ![Top 10](https://img.shields.io/badge/Top_10_Finishes-7-2ea44f?style=flat-square)
 ![Highs](https://img.shields.io/badge/Public_Highs-8-d73a49?style=flat-square)
@@ -36,11 +36,11 @@ My work centres on the places where value crosses boundaries: **LayerZero OFT/OA
 **What clients get**
 
 - 🌐 **Omnichain depth** — OFT/OApp peers, `lzReceive`/compose flows, decimal and dust handling, blacklist and supply invariants across chains (Ethena OFT, Ethena Tempo OFT, NaraUSD OVault).
-- 🔁 **DeFi composition** — DEXs and routers (DragonSwap, Blackhole CL, Hydrex MultiRouter, Nima Labs RFQ), ve/gauge/emission systems (Hydrex), lending integrations (Morpho, Euler, Aave V4 price feeds for ether.fi Cash), staking and RWA (Cian Bondify & Staple, NARA).
+- 🔁 **DeFi composition** — DEXs and routers (DragonSwap, Blackhole CL, Hydrex MultiRouter, Nima Labs RFQ), ve/gauge/emission systems (Hydrex, Blackhole), lending integrations (Morpho, Euler, Aave V4 price feeds for ether.fi Cash), staking and RWA (Cian Bondify on EVM and Stellar, Staple, NARA).
 - 🧪 **Proof, not speculation** — Foundry PoCs and fork tests for every issue that moves funds.
 - 📝 **Reports engineers can act on** — prioritised by real exploitability, with concrete fixes.
 
-**Languages:** Solidity · Rust (Solana / Anchor)
+**Languages:** Solidity · Rust (Solana / Anchor, Stellar / Soroban)
 
 ---
 
@@ -145,12 +145,14 @@ My work centres on the places where value crosses boundaries: **LayerZero OFT/OA
 Delivered with Paladin Blockchain Security and independently. Most reports are under client NDA; public reports are linked where available.
 
 <details open>
-<summary><strong>2026 — 18 reviews</strong></summary>
+<summary><strong>2026 — 20 reviews</strong></summary>
 
 <br/>
 
 | Protocol | Scope | Category | Language | Report | Date |
 | --- | --- | --- | --- | :---: | --- |
+| [Blackhole](https://blackhole.xyz/) | Minter & emissions upgrade | Emissions / ve(3,3) | Solidity | — | Dec 2026 |
+| [CIAN](https://cian.app/) | Bondify on Stellar | RWA | Rust (Soroban) | — | Dec 2026 |
 | [Hydrex](https://www.hydrex.fi/) | Governance — HydrexGovernor & EmissionsGovernor | Governance / ve(3,3) | Solidity | — | Sep 2026 |
 | [Nara](https://docs.nara.io/) | NaraUSD OVault — multi-collateral token, OFTs & composers | LayerZero / Stablecoin | Solidity | — | Aug 2026 |
 | [ether.fi](https://www.ether.fi/) | Cash — Aave V4 price feeds (Chainlink, Pyth, Veda) | Oracles / Lending | Solidity | — | Jul 2026 |
@@ -160,11 +162,11 @@ Delivered with Paladin Blockchain Security and independently. Most reports are u
 | Pulse | DEX & token launch system | DEX / Launchpad | Solidity | — | May 2026 |
 | [CIAN](https://cian.app/) | Bondify | RWA | Solidity | — | May 2026 |
 | [Ethena](https://ethena.fi/) | Tempo OFT (sUSDe) | LayerZero / Cross-chain | Solidity | — | Apr 2026 |
+| [Saphyre](https://saphyre.xyz/) (Nima Labs) | RFQ settlement | RFQ / DEX | Solidity | [📄](https://paladinsec.co/assets/audits/20260429_Paladin_SaphyreRFQSettlement_Final_Report.pdf) | Apr 2026 |
 | [CIAN](https://cian.app/) | Staple | DEX / RWA | Solidity | — | Apr 2026 |
 | [Hydrex](https://www.hydrex.fi/) | Asynchronous (ERC-7540) gauges | Vaults / Gauges | Solidity | — | Mar 2026 |
 | [Hydrex](https://www.hydrex.fi/) | MultiRouter | DEX / Router | Solidity | — | Mar 2026 |
 | Planchet | Smart contracts | DeFi | Solidity | — | Mar 2026 |
-| Nima Labs | RFQ settlement | RFQ / DEX | Solidity | — | Feb 2026 |
 | [Hydrex](https://www.hydrex.fi/) | Incentive Campaign | Incentives | Solidity | — | Jan 2026 |
 | [Hydrex](https://www.hydrex.fi/) | DCA | DCA | Solidity | — | Jan 2026 |
 | [Hydrex](https://www.hydrex.fi/) | Emission Schedule | Emissions / Tokenomics | Solidity | — | 2026 |
@@ -182,9 +184,9 @@ Delivered with Paladin Blockchain Security and independently. Most reports are u
 | [Nara](https://docs.nara.io/) | Staking & core contracts | Staking | Solidity | — | Dec 2025 |
 | Singularity | Deep-funding escrow | DeFi | Solidity | — | Dec 2025 |
 | [DragonSwap](https://dragonswap.xyz/) | Split Router | DEX / Router | Solidity | — | Nov 2025 |
-| [Hydrex](https://www.hydrex.fi/) | Incentive Campaigns | Incentives | Solidity | — | Nov 2025 |
+| [Hydrex](https://www.hydrex.fi/) | Incentive Campaigns | Incentives | Solidity | [📄](https://paladinsec.co/projects/hydrex/) | Nov 2025 |
 | [Ethena](https://ethena.fi/) | OFT contracts | LayerZero / Cross-chain | Solidity | [📄](https://github.com/kristiyanmaslarov/Audits/blob/main/PrivateAudits/20251024_Paladin_EthenaOFT_Final_Report.pdf) | Oct 2025 |
-| [DragonSwap](https://dragonswap.xyz/) | Staker, price oracle & marketplace staker | Staking | Solidity | — | Oct 2025 |
+| [DragonSwap](https://dragonswap.xyz/) | Staker, price oracle & marketplace staker | Staking | Solidity | [📄](https://paladinsec.co/assets/audits/20251014_Paladin_DragonSwapStaker_Final_Report.pdf) | Oct 2025 |
 | [Hydrex](https://www.hydrex.fi/) | Gauge Morpho vaults | Vaults / Gauges | Solidity | — | Sep 2025 |
 | [DragonSwap](https://dragonswap.xyz/) | Staker | Staking | Solidity | — | 2025 |
 | A7A5 | Smart contracts | Stablecoin | Solidity | — | 2025 |
